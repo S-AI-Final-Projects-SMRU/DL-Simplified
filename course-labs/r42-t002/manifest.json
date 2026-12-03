@@ -1,0 +1,14 @@
+{
+  "train": [
+    "diagonal-02",
+    "zero-01"
+  ],
+  "validation": [
+    "diagonal-03",
+    "zero-03"
+  ],
+  "test": [
+    "diagonal-01",
+    "zero-02"
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  {"record_id":"zero-01","group_id":"zero-group-01","pixels":[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],"label":0},
+  {"record_id":"zero-02","group_id":"zero-group-02","pixels":[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],"label":0},
+  {"record_id":"zero-03","group_id":"zero-group-03","pixels":[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],"label":0},
+  {"record_id":"diagonal-01","group_id":"diagonal-group-01","pixels":[[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]],"label":1},
+  {"record_id":"diagonal-02","group_id":"diagonal-group-02","pixels":[[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]],"label":1},
+  {"record_id":"diagonal-03","group_id":"diagonal-group-03","pixels":[[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]],"label":1}
+]

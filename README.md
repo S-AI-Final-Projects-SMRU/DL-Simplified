@@ -219,3 +219,8 @@ If you'd like to contact me, you can reach me through my social media handles.
 
 
 > _Banner Credit: [Sahil Kumar](https://github.com/sahil07-rg)_
+
+
+## S&AI course lab fixtures
+
+- [R42-T002: group-aware split manifest](course-labs/r42-t002/README.md) — deterministic train, validation, and test IDs for a synthetic image fixture.
