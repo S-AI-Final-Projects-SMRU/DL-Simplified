@@ -1,0 +1,15 @@
+$ python3 -m unittest -v
+test_bad_text_pixel_is_reported_with_location (test_pipeline.ValidateRecordsTests.test_bad_text_pixel_is_reported_with_location) ... ok
+test_duplicate_record_id_is_reported (test_pipeline.ValidateRecordsTests.test_duplicate_record_id_is_reported) ... ok
+test_invalid_label_is_reported (test_pipeline.ValidateRecordsTests.test_invalid_label_is_reported) ... ok
+test_issue_names_record_field_and_reason (test_pipeline.ValidateRecordsTests.test_issue_names_record_field_and_reason) ... ok
+test_missing_record_id_is_reported (test_pipeline.ValidateRecordsTests.test_missing_record_id_is_reported) ... ok
+test_out_of_range_numeric_pixel_is_reported (test_pipeline.ValidateRecordsTests.test_out_of_range_numeric_pixel_is_reported) ... ok
+test_synthetic_fixture_matches_contract (test_pipeline.ValidateRecordsTests.test_synthetic_fixture_matches_contract) ... ok
+test_wrong_tensor_shape_is_reported (test_pipeline.ValidateRecordsTests.test_wrong_tensor_shape_is_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+exit_status=0

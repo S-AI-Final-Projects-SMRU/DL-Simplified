@@ -74,6 +74,12 @@ Project Folder Name/
 └── requirements.txt    <- requirements file for the list of plugin(s) & functions
 ```
 
+
+
+### Course lab examples
+
+- [R42-T001: Fashion-MNIST image contract smoke fixture](course-labs/r42-t001/README.md) — a standard-library validator and synthetic test fixture.
+
 Please follow the [Code of Conduct](https://github.com/abhisheks008/DL-Simplified/blob/main/Code_of_conduct.md) and [Contributing Guidelines](https://github.com/abhisheks008/DL-Simplified/blob/main/CONTRIBUTING.md) while contributing in this project repository.
 
 ## 🧮 Workflow

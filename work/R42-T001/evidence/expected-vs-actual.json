@@ -1,0 +1,12 @@
+{
+  "expected": {
+    "record_count": 6,
+    "labels": [0, 0, 0, 1, 1, 1],
+    "validation_errors": 0
+  },
+  "actual": {
+    "record_count": 6,
+    "labels": [0, 0, 0, 1, 1, 1],
+    "validation_errors": 0
+  }
+}

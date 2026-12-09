@@ -1,0 +1,24 @@
+Control: changed the expected label list in a temporary test copy.
+$ python3 -m unittest -v
+test_bad_text_pixel_is_reported_with_location (test_pipeline.ValidateRecordsTests.test_bad_text_pixel_is_reported_with_location) ... ok
+test_duplicate_record_id_is_reported (test_pipeline.ValidateRecordsTests.test_duplicate_record_id_is_reported) ... ok
+test_invalid_label_is_reported (test_pipeline.ValidateRecordsTests.test_invalid_label_is_reported) ... ok
+test_issue_names_record_field_and_reason (test_pipeline.ValidateRecordsTests.test_issue_names_record_field_and_reason) ... ok
+test_missing_record_id_is_reported (test_pipeline.ValidateRecordsTests.test_missing_record_id_is_reported) ... ok
+test_out_of_range_numeric_pixel_is_reported (test_pipeline.ValidateRecordsTests.test_out_of_range_numeric_pixel_is_reported) ... ok
+test_synthetic_fixture_matches_contract (test_pipeline.ValidateRecordsTests.test_synthetic_fixture_matches_contract) ... FAIL
+test_wrong_tensor_shape_is_reported (test_pipeline.ValidateRecordsTests.test_wrong_tensor_shape_is_reported) ... ok
+
+======================================================================
+FAIL: test_synthetic_fixture_matches_contract (test_pipeline.ValidateRecordsTests.test_synthetic_fixture_matches_contract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".../test_pipeline.py", line 18, in test_synthetic_fixture_matches_contract
+    self.assertEqual([record["label"] for record in self.records], [1, 0, 0, 1, 1, 1])
+AssertionError: Lists differ: [0, 0, 0, 1, 1, 1] != [1, 0, 0, 1, 1, 1]
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=1)
+exit_status=1

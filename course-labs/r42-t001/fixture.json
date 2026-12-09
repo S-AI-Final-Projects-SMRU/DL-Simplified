@@ -1,0 +1,8 @@
+[
+  {"record_id": "image-01", "group_id": "group-a", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+  {"record_id": "image-02", "group_id": "group-a", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+  {"record_id": "image-03", "group_id": "group-b", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+  {"record_id": "image-04", "group_id": "group-b", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1},
+  {"record_id": "image-05", "group_id": "group-c", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1},
+  {"record_id": "image-06", "group_id": "group-c", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1}
+]
