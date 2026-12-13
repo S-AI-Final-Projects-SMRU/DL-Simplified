@@ -85,6 +85,7 @@ Project Folder Name/
 - [R42-T008: Synthetic image error analysis](course-labs/r42-t008/README.md) — ID-aligned false-positive and false-negative reporting on a synthetic 4×4 grayscale fixture.
 
 - [R42-T009: Image row-order perturbation](course-labs/r42-t009/README.md) — confirms synthetic fixture predictions stay with stable record IDs after reordering and rejects a 3-column image.
+- [R42-T010: Saved image pipeline interface](course-labs/r42-t010/README.md) — saves and validates a versioned JSON config before prediction.
 
 Please follow the [Code of Conduct](https://github.com/abhisheks008/DL-Simplified/blob/main/Code_of_conduct.md) and [Contributing Guidelines](https://github.com/abhisheks008/DL-Simplified/blob/main/CONTRIBUTING.md) while contributing in this project repository.
 

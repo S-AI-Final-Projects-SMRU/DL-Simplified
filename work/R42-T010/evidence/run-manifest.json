@@ -1,0 +1,19 @@
+{
+  "task_id": "R42-T010",
+  "issue": 10,
+  "branch": "R42-T010",
+  "organization_base": "S-AI-Final-Projects-SMRU/DL-Simplified@main",
+  "base_commit": "b49fcea6ce4aa3085dc5f4c341d2abac63159706",
+  "test_command": "python3 -m unittest discover -s course-labs/r42-t010 -p 'test_*.py'",
+  "test_count": 8,
+  "config_format": "JSON",
+  "schema_version": 1,
+  "score_tolerance": 1e-12,
+  "fixture": "six synthetic 4x4 grayscale images; not Food-101",
+  "split_counts": {
+    "train": 4,
+    "validation": 1,
+    "test": 1
+  }
+}
+

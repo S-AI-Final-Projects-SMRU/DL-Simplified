@@ -1,0 +1,94 @@
+{
+  "scope": "synthetic pipeline verification only; not Food-101 or real-world performance",
+  "config_before_save": {
+    "schema_version": 1,
+    "input_shape": [
+      4,
+      4
+    ],
+    "pixel_range": [
+      0,
+      255
+    ],
+    "positive_score_threshold": 0.25
+  },
+  "config_after_reload": {
+    "schema_version": 1,
+    "input_shape": [
+      4,
+      4
+    ],
+    "pixel_range": [
+      0,
+      255
+    ],
+    "positive_score_threshold": 0.25
+  },
+  "predictions_before_save": [
+    {
+      "record_id": "t010-01",
+      "score": 0,
+      "label": 0
+    },
+    {
+      "record_id": "t010-02",
+      "score": 0,
+      "label": 0
+    },
+    {
+      "record_id": "t010-03",
+      "score": 0,
+      "label": 0
+    },
+    {
+      "record_id": "t010-04",
+      "score": 0.25,
+      "label": 1
+    },
+    {
+      "record_id": "t010-05",
+      "score": 0.25,
+      "label": 1
+    },
+    {
+      "record_id": "t010-06",
+      "score": 0.25,
+      "label": 1
+    }
+  ],
+  "predictions_after_reload": [
+    {
+      "record_id": "t010-01",
+      "score": 0,
+      "label": 0
+    },
+    {
+      "record_id": "t010-02",
+      "score": 0,
+      "label": 0
+    },
+    {
+      "record_id": "t010-03",
+      "score": 0,
+      "label": 0
+    },
+    {
+      "record_id": "t010-04",
+      "score": 0.25,
+      "label": 1
+    },
+    {
+      "record_id": "t010-05",
+      "score": 0.25,
+      "label": 1
+    },
+    {
+      "record_id": "t010-06",
+      "score": 0.25,
+      "label": 1
+    }
+  ],
+  "score_tolerance": 1e-12,
+  "labels_match": true
+}
+

@@ -1,0 +1,3 @@
+record_id=t010-06 expected=0 actual=1
+AssertionError: deliberately incorrect expected label (exit status 1 expected)
+
